@@ -1,8 +1,9 @@
-.card
+ .card
 {
-    flex-basis: 300px;
-    margin:20px;
+     flex-basis: 300px;
+    margin:10px;
     box-shadow: 1px 1px 4px 2px #CCC;
+    height: 150;
 }
 .card div
 {
@@ -11,5 +12,10 @@
 .card p
 {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
 }
+.card img{
+    width: 70px;
+    height: auto;
+    border-radius: 8px;
+}  
